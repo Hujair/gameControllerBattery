@@ -2,6 +2,7 @@ import QtQuick
 import qs.Common
 import qs.Modules.Plugins
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -176,7 +177,7 @@ PluginSettings {
                         elide: Text.ElideRight
                     }
 
-                    DankTextField {
+                    DTextField {
                         id: customNameField
                         width: parent.width
                         text: displaySection.customNames[modelData.path] || ""
@@ -185,7 +186,7 @@ PluginSettings {
                 }
             }
 
-            DankButton {
+            DButton {
                 visible: displaySection.knownControllers.length > 0
                 width: parent.width
                 text: "Apply"
@@ -243,7 +244,7 @@ PluginSettings {
                 wrapMode: Text.WordWrap
             }
 
-            DankButtonGroup {
+            DButtonGroup {
                 id: updateMethodGroup
                 width: parent.width
                 model: root.updateModeLabels

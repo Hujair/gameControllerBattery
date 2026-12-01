@@ -4,6 +4,7 @@ import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
 import Quickshell.Io
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -500,7 +501,7 @@ PluginComponent {
                 height: controllerIcon.height
                 anchors.verticalCenter: parent.verticalCenter
 
-                DankIcon {
+                DIcon {
                     id: controllerIcon
                     name: "sports_esports"
                     size: Theme.iconSize
@@ -508,7 +509,7 @@ PluginComponent {
                     anchors.verticalCenter: parent.verticalCenter
                 }
 
-                DankIcon {
+                DIcon {
                     visible: root.hasControllerBattery && !root.primaryControllerCharging
                     name: root.controllerSubIconName
                     size: controllerIcon.size * 0.52
@@ -582,7 +583,7 @@ PluginComponent {
                 height: controllerIconV.height
                 anchors.horizontalCenter: parent.horizontalCenter
 
-                DankIcon {
+                DIcon {
                     id: controllerIconV
                     name: "sports_esports"
                     size: Theme.iconSize
@@ -590,7 +591,7 @@ PluginComponent {
                     anchors.horizontalCenter: parent.horizontalCenter
                 }
 
-                DankIcon {
+                DIcon {
                     visible: root.hasControllerBattery && !root.primaryControllerCharging
                     name: root.controllerSubIconName
                     size: controllerIconV.size * 0.52
